@@ -1,0 +1,33 @@
+name: Compatibility rule proposal
+description: Propose one bounded, evidence-backed planning constraint.
+title: "rule: "
+labels: [enhancement, research]
+body:
+  - type: textarea
+    id: user-problem
+    attributes:
+      label: User problem
+      description: What decision cannot the current v1 contract represent?
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: Minimal input and expected output
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Link authoritative or real-world sources and state uncertainty.
+    validations:
+      required: true
+  - type: textarea
+    id: tradeoff
+    attributes:
+      label: Scope and trade-off
+      description: Explain false positives, false negatives, and why this belongs in the solver.
+    validations:
+      required: true
+

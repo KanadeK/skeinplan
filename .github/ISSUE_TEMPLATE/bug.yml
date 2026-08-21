@@ -1,0 +1,44 @@
+name: Bug report
+description: Report a reproducible incorrect result or CLI failure.
+title: "bug: "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Please remove personal stash details and credentials before sharing files.
+  - type: input
+    id: version
+    attributes:
+      label: SkeinPlan version
+      placeholder: 0.1.0
+    validations:
+      required: true
+  - type: input
+    id: node
+    attributes:
+      label: Node.js version and operating system
+      placeholder: Node 22.18.0 on Windows 11
+    validations:
+      required: true
+  - type: textarea
+    id: command
+    attributes:
+      label: Exact command
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: input
+    attributes:
+      label: Minimal redacted input
+      description: Prefer the smallest stash and project JSON that reproduce the problem.
+      render: json
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Actual and expected result
+    validations:
+      required: true
+
