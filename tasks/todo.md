@@ -12,6 +12,6 @@
 - [x] Add user, contributor, security, and repair documentation.
 - [x] Pass unit, integration, acceptance, and package checks locally.
 - [x] Pass code, security, secret, author, and release review locally.
-- [ ] Publish the public repository and green CI.
-- [ ] Publish and verify `v0.1.0` with an installable tarball.
-- [ ] Send Gmail notification to the owner.
+- [x] Publish the public repository and green CI.
+- [x] Publish and verify `v0.1.0` with an installable tarball.
+- [x] Send Gmail notification to the owner.
