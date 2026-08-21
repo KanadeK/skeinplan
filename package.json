@@ -1,0 +1,49 @@
+{
+  "name": "skeinplan",
+  "version": "0.1.0",
+  "description": "Turn partial yarn stash into deterministic project plans or an exact purchase gap.",
+  "type": "module",
+  "bin": {
+    "skeinplan": "bin/skeinplan.js"
+  },
+  "exports": "./src/index.js",
+  "files": [
+    "bin/",
+    "src/",
+    "examples/",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "check": "node --check src/contract.js && node --check src/io.js && node --check src/matcher.js && node --check src/report.js && node --check src/cli.js && node --check src/index.js && node --check bin/skeinplan.js && node --check scripts/acceptance.mjs",
+    "test": "node --test",
+    "test:contract": "node --test test/contract.test.js",
+    "acceptance": "node scripts/acceptance.mjs",
+    "prepack": "npm run check && npm test && npm run acceptance"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KanadeK/skeinplan.git"
+  },
+  "homepage": "https://github.com/KanadeK/skeinplan#readme",
+  "bugs": {
+    "url": "https://github.com/KanadeK/skeinplan/issues"
+  },
+  "keywords": [
+    "knitting",
+    "crochet",
+    "yarn",
+    "stash",
+    "yardage",
+    "local-first",
+    "cli"
+  ],
+  "author": "KanadeK <121669563+KanadeK@users.noreply.github.com>",
+  "license": "MIT",
+  "sideEffects": false
+}
+
