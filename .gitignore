@@ -1,7 +1,7 @@
 node_modules/
+.npm-cache/
 artifacts/
 dist/
 coverage/
 *.tgz
 .DS_Store
-

@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "name": "Harbour stripe scarf",
+  "required_meters": 380,
+  "safety_margin_percent": 10,
+  "density": {
+    "target_meters_per_100g": 220,
+    "tolerance_percent": 12
+  },
+  "allowed_fibers": ["wool", "alpaca"],
+  "forbidden_fibers": ["mohair"],
+  "allowed_care": ["hand-wash"],
+  "combination_policy": "same_color_family",
+  "max_lots": 3
+}
+

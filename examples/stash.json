@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "lots": [
+    {
+      "id": "fjord-blue-73g",
+      "name": "Fjord blue merino — 73 g remainder",
+      "yarn_id": "north-mill-fjord",
+      "remaining_grams": 73,
+      "label_grams": 100,
+      "label_meters": 220,
+      "fibers": { "wool": 100 },
+      "care": "hand-wash",
+      "color_family": "blue",
+      "dye_lot": "A17"
+    },
+    {
+      "id": "fjord-blue-61g",
+      "name": "Fjord blue merino — 61 g remainder",
+      "yarn_id": "north-mill-fjord",
+      "remaining_grams": 61,
+      "label_grams": 100,
+      "label_meters": 220,
+      "fibers": { "wool": 100 },
+      "care": "hand-wash",
+      "color_family": "blue",
+      "dye_lot": "A17"
+    },
+    {
+      "id": "storm-blue-alpaca-80g",
+      "name": "Storm blue wool-alpaca — 80 g remainder",
+      "yarn_id": "ridge-storm",
+      "remaining_grams": 80,
+      "label_grams": 100,
+      "label_meters": 200,
+      "fibers": { "wool": 70, "alpaca": 30 },
+      "care": "hand-wash",
+      "color_family": "blue",
+      "dye_lot": "S04"
+    },
+    {
+      "id": "moss-green-100g",
+      "name": "Moss green merino — full skein",
+      "yarn_id": "north-mill-fjord",
+      "remaining_grams": 100,
+      "label_grams": 100,
+      "label_meters": 220,
+      "fibers": { "wool": 100 },
+      "care": "hand-wash",
+      "color_family": "green",
+      "dye_lot": "M09"
+    },
+    {
+      "id": "cloud-cotton-90g",
+      "name": "Cloud cotton — 90 g remainder",
+      "yarn_id": "summer-cloud",
+      "remaining_grams": 90,
+      "label_grams": 100,
+      "label_meters": 220,
+      "fibers": { "cotton": 100 },
+      "care": "machine-wash",
+      "color_family": "white",
+      "dye_lot": "C11"
+    },
+    {
+      "id": "heather-mohair-50g",
+      "name": "Heather mohair blend — 50 g remainder",
+      "yarn_id": "mist-heather",
+      "remaining_grams": 50,
+      "label_grams": 50,
+      "label_meters": 210,
+      "fibers": { "wool": 60, "mohair": 40 },
+      "care": "hand-wash",
+      "color_family": "purple",
+      "dye_lot": "H02"
+    },
+    {
+      "id": "amber-bulky-100g",
+      "name": "Amber bulky wool — full skein",
+      "yarn_id": "highland-bulky",
+      "remaining_grams": 100,
+      "label_grams": 100,
+      "label_meters": 100,
+      "fibers": { "wool": 100 },
+      "care": "hand-wash",
+      "color_family": "orange",
+      "dye_lot": "B08"
+    }
+  ]
+}
+
