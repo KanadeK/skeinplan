@@ -4,7 +4,7 @@
 before you cast on.**
 
 [![CI](https://github.com/KanadeK/skeinplan/actions/workflows/ci.yml/badge.svg)](https://github.com/KanadeK/skeinplan/actions/workflows/ci.yml)
-[![MIT license](https://img.shields.io/badge/license-MIT-8f2d4f.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![Node 22+](https://img.shields.io/badge/node-%3E%3D22-45634b.svg)](package.json)
 
 SkeinPlan is a local-first CLI for partial skeins. Give it the weight and label
